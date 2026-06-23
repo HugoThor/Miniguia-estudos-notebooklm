@@ -1,3 +1,3 @@
 # Miniguia-estudos-notebooklm
-Projeto com foco em criar um guia de estudos com IA utilizando a ferramenta NotebookLM
+Projeto com foco em criar um guia de estudos sobre Cybersegurança utilizando a ferramenta NotebookLM
 Tema escolhido: Cybersegurança
